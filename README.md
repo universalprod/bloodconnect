@@ -99,3 +99,11 @@ GitHub Pages only hosts the frontend; Firebase Authentication and Firestore rema
 - `src/firebase.js` — Firebase initialization, session sign-in, submissions, and authorized donor search.
 - `src/firebase-config.js` — Firebase web app configuration placeholder.
 - `firestore.rules` — field validation, create-only public submissions, and coordinator-gated reads.
+
+# Team Member (section B4)
+ 
+1. Anuj kumar (B4-71, 2602560)
+2. Viraj kr Singh (B4-73, 2501309)
+3. Manvi Sharma (B4-29, 2601951)
+4. Aman Anand (B4-01, 2601565)
+5. Ankit Jha (B4-70, 2602568)
