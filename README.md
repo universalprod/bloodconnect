@@ -1,12 +1,12 @@
 # Blood bank management system 
 
-#Course B.tech 1st year-(section-B4)
-#Lab:  Innovation & Design Thinking Lab
-#| Session: 2026-2027
-#Institution: Greater Noida Institute of
+Course B.tech 1st year-(section-B4)
+Lab:  Innovation & Design Thinking Lab
+| Session: 2026-2027
+Institution: Greater Noida Institute of
 Technology (GNIOT), Greater Noida (Affiliated
 to AKTU, Lucknow)
-#Project Mentor: Mr. Shashikant (Assistant
+Project Mentor: Mr. Shashikant (Assistant
 Professor)
 
 
