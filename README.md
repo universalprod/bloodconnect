@@ -1,5 +1,16 @@
-# BloodConnect
+Blood bank management system 
 
+Course B.tech 1st year-(section-B4)
+Lab:  Innovation & Design Thinking Lab
+| Session: 2026-2027
+Institution: Greater Noida Institute of
+Technology (GNIOT), Greater Noida (Affiliated
+to AKTU, Lucknow)
+Project Mentor: Mr. Shashikant (Assistant
+Professor)
+
+
+# Blood connect 
 A responsive blood-donation website with donor registration, coordinator-only donor search, and blood request submissions. Donor and patient records are stored in Firebase Cloud Firestore. The existing visual design is retained, with a coordinator sign-in/search panel added to the community section.
 
 ## Run locally
