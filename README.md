@@ -2,15 +2,15 @@
 
 **Course** B.tech 1st year-(section-B4)
 
-Lab:  Innovation & Design Thinking Lab
+**Lab:**  Innovation & Design Thinking Lab
 
-| Session: 2026-2027
+**| Session:** 2026-2027
 
-Institution: Greater Noida Institute of
+**Institution:** Greater Noida Institute of
 Technology (GNIOT), Greater Noida (Affiliated
 to AKTU, Lucknow)
 
-Project Mentor: Mr. Shashikant (Assistant
+**Project Mentor:** Mr. Shashikant (Assistant
 Professor)
 
 
@@ -102,8 +102,8 @@ GitHub Pages only hosts the frontend; Firebase Authentication and Firestore rema
 
 # Team Member (section B4)
  
-1. Anuj kumar (B4-71, 2602560)
-2. Viraj kr Singh (B4-73, 2501309)
-3. Manvi Sharma (B4-29, 2601951)
-4. Aman Anand (B4-01, 2601565)
-5. Ankit Jha (B4-70, 2602568)
+**1. Anuj kumar** (B4-71, 2602560)
+**2. Viraj kr Singh** (B4-73, 2501309)
+**3. Manvi Sharma** (B4-29, 2601951)
+**4. Aman Anand** (B4-01, 2601565)
+**5. Ankit Jha** (B4-70, 2602568)
